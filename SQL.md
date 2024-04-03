@@ -11,6 +11,8 @@ This database is designed to support the functionality of a workplace tracking s
 - [worker_company](#worker_company)
 - [workArea](#workarea)
 - [worker_workArea](#worker_workarea)
+- [work_log](#work_log)
+- [workArea_files](#workArea_files)
 
 ### worker
 Stores information about individual workers.
@@ -53,6 +55,16 @@ Defines specific work areas within or associated with companies.
 Manages the association between workers and their work areas.
 
 ![worker-workAreaDoc](https://github.com/KimRautiainen/WorkplaceTrackerBackend/assets/103430042/fda36473-1e15-4136-9828-6728435985ea)
+
+### work_log
+Records work periods for individual workers within specific work areas, capturing details about work duration and activities.
+
+![workLog](https://github.com/KimRautiainen/WorkplaceTrackerBackend/assets/103430042/7706244d-cfed-46fa-92eb-21bc3fb711c6)
+
+### workArea_files
+Stores files related to specific work areas, including documents and photos, facilitating resource sharing and documentation.
+
+![workAreaFiles](https://github.com/KimRautiainen/WorkplaceTrackerBackend/assets/103430042/09d37a48-f102-42e5-9941-3a66aca3f65f)
 
 ## Usage Notes
 
